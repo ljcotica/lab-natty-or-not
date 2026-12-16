@@ -11,7 +11,7 @@ Foi utilizado o DeepSeek para desenvolver templates de acordo com as especifica�
 🚀 Resultados
 O site é uma vitrine virtual para pessoas que desejam ter uma experiência única de compras em sua viagem à China. Com acompanhamento personalizado e acompanhamento de todo o processo de compras, com vitrine virtual e o ambiente de administração que controla todo o processo de pedidos, orçamentos, compras, entregas, rastreio e contato com os clientes.
 
-LINK PARA O SITE: guan.com.br
+LINK PARA O SITE: **[GUAN](https://guan.com,br)**
 
 💭 Reflexão
 Criar este site/app foi uma experiência reveladora sobre o potencial criativo das IAs e como elas podem ser aplicadas em diferentes contextos.
