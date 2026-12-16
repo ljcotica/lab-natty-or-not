@@ -1,4 +1,5 @@
-**[GUAN - Personal Shooper](https://guan.com,br)** - A China em novas perspectivas 🌌
+
+## **[GUAN - Personal Shooper](https://guan.com,br)** - A China em novas perspectivas 🌌
 
 ## 📒 Descrição
 Este site ajuda as pessoas que querem um personal shopper na sua visita à China. A equipe responsável faz toda a intermediação e comunicação com as empresas/vendedores, auxiliando os compradores com dicas e orientações, deixando a experiência de compras muito mais amigável e agraável.
